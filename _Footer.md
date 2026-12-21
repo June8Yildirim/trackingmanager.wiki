@@ -1,0 +1,1 @@
+Habitizer user guide · edit the source in [`docs/wiki/`](https://github.com/June8Yildirim/trackingmanager/tree/main/docs/wiki) · [Privacy policy](https://github.com/June8Yildirim/trackingmanager/blob/main/privacy-policy.html)
